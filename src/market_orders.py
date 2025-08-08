@@ -69,14 +69,7 @@ def place_market_order(symbol, side, quantity):
         log_api_error(e, "market order placement")
         return None
         
-    except BinanceOrderException as e:
-        logger.error(f"Binance Order Error: {e.message} (Code: {e.code})")
-        return None
-        
-    except Exception as e:
-        logger.error(f"Unexpected Error: {str(e)}")
-        return None
-
+    
 
 def main():
     """

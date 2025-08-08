@@ -71,12 +71,6 @@ def place_limit_order(symbol, side, quantity, price):
     except Exception as e:
         log_api_error(e, "limit order placement")
         return None
-        logger.error(f"Binance Order Error: {e.message} (Code: {e.code})")
-        return None
-        
-    except Exception as e:
-        logger.error(f"Unexpected Error: {str(e)}")
-        return None
 
 
 def main():
